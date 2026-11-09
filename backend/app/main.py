@@ -3,6 +3,8 @@ from fastapi import FastAPI, HTTPException, status
 from app.config import settings
 from sqlalchemy import create_engine, text
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
